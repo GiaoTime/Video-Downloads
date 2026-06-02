@@ -1,0 +1,5 @@
+work/
+outputs/
+*.log
+.DS_Store
+node_modules/

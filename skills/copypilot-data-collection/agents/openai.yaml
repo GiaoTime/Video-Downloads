@@ -1,0 +1,7 @@
+interface:
+  display_name: "CopyPilot Data Collection"
+  short_description: "Collect content and media assets"
+  default_prompt: "Use $copypilot-data-collection to collect title, tags, transcript, captions, and media files from this shared link or local media file."
+
+policy:
+  allow_implicit_invocation: true
